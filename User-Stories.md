@@ -1,7 +1,7 @@
 Welcome to the group8_project1 wiki!
 
 As a user, I want the computer to fire, so the game feels challenging.
-Conversation:
+Conversation: </br>
 	-It should fire following a grid. (Fire skip fire).
 	-It should fire randomly.
 	-Once it hits a ship, it should start trying to
