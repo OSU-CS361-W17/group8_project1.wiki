@@ -13,7 +13,7 @@ Conversation:
 
 Confirmation:
 
-	-If the ship fires 50 times, it will have no where else to fire if it hasn't hit a ship, thus firing in a grid will work.
+	-If the ship fires 50 times, it will have nowhere else to fire if it hasn't hit a ship, thus firing in a grid will work.
 
 	-If the ship fires in a different spot every time the game starts, we'll know it fires randomly.
 	
