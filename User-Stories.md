@@ -38,16 +38,16 @@ Confirmation
 - Ensure that the ship object has no hits before placement
 - Check that the ship is not being placed on occupied grid location.
 
-Tsewei Peng
-As a user, I want to be able to see the grid coordinates easily, so I can place my ships and fire shots accurately.
-Conversation:
-	- There will be an extra row on the top
-	- There will be an extra column on the left
-	- There will be number labels on the extra rows and columns to display x, y coordinates
-	- The extra row and column will have a different background color from the normal game grids.
-	- The extra row and column will not be changed during the course of a game.
-Confirmation:
-	- Open index.html
-	- check if the coordinates are displayed in an extra row and column. 
-	- Run the game
-	- Check if the coordinates are displayed the same as before the game started.
+Tsewei Peng   
+As a user, I want to be able to see the grid coordinates easily, so I can place my ships and fire shots accurately.   
+Conversation:   
+	- There will be an extra row on the top   
+	- There will be an extra column on the left   
+	- There will be number labels on the extra rows and columns to display x, y coordinates   
+	- The extra row and column will have a different background color from the normal game grids.   
+	- The extra row and column will not be changed during the course of a game.   
+Confirmation:   
+	- Open index.html   
+	- check if the coordinates are displayed in an extra row and column.    
+	- Run the game   
+	- Check if the coordinates are displayed the same as before the game started.   
