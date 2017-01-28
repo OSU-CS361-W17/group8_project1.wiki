@@ -1,5 +1,3 @@
-Welcome to the group8_project1 wiki!
-
 Chase McWhirt
 As a user, I want the computer to fire, so the game feels challenging.
 
@@ -22,3 +20,15 @@ Confirmation:
 	-If the AI starts hunting a ship it has hit, we'll know it can seek and destroy ships.
 
 	-If the computer can win, we'll know the player can lose.
+
+Author: Joshua Lioy
+As a user, I want to place my ships on the board, so I can start a game of Battleship.
+Conversation:
+•	The player will only be able to place their ships within the boundaries of the grid.
+•	Once the ships are placed on the board they will not change position.
+•	The ships can be placed horizontally or vertically but not diagonally.
+Confirmation
+•	Check that the ship is not being placed outside of the grid boundaries.
+•	Ensure that the ship object is placed horizontally or vertically
+•	Ensure that the ship object has no hits before placement
+•	Check that the ship is not being placed on occupied grid location.
