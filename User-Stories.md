@@ -1,4 +1,4 @@
-Chase McWhirt
+Chase McWhirt   
 As a user, I want the computer to fire, so the game feels challenging.
 
 Conversation:
