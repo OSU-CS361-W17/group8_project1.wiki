@@ -1,5 +1,6 @@
 Welcome to the group8_project1 wiki!
 
+Chase McWhirt
 As a user, I want the computer to fire, so the game feels challenging.
 
 Conversation:
