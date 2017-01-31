@@ -53,6 +53,7 @@ Confirmation:
 	- Check if the coordinates are displayed the same as before the game started.   
 
 Bruce Garcia
+
 Card: As a battleship player, I want to fire a shot, so that can destroy the enemy shit.
 
 Conversation: 
